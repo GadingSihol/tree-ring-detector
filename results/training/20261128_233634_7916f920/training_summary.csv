@@ -1,0 +1,2 @@
+﻿Metode/Konfigurasi,Jumlah Training,Jumlah Testing,Jumlah Dievaluasi,Jumlah Sampel Valid,Berhasil,Gagal,Exact Match Rate (%),Tolerance ±1 (%),MAE,RMSE,MAPE (%),N MAE,N RMSE,N MAPE,Diproses,Gagal Diproses,Ground Truth Valid,Tanpa Ground Truth,Deteksi Tepat / Seluruh Gambar (%)
+Kandidat 1,102,0,102,102,6,96,5.882352941176471,17.647058823529413,6.196078431372549,8.122831535669242,33.88352707158481,102,102,102,102,0,102,0,5.882352941176471

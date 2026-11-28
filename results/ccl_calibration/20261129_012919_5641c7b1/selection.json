@@ -1,0 +1,47 @@
+{
+  "base_run": "20261128_235759_2f47e5c6",
+  "parameters": {
+    "canny_low_factor": 0.56,
+    "canny_high_factor": 1.18,
+    "canny_low_floor": 15,
+    "canny_high_ceiling": 225,
+    "closing_kernel": 5,
+    "dilation_kernel": 3,
+    "erosion_kernel": 3,
+    "prominence_factor": 1.25,
+    "distance_factor": 0.78,
+    "continuity_offset": 0.06,
+    "dp_window": 3,
+    "edge_weight": 0.55,
+    "ccl_min_coverage": 0.2
+  },
+  "winner": {
+    "Metode/Konfigurasi": "CCL 20%",
+    "Jumlah Training": 102,
+    "Jumlah Testing": 0,
+    "Jumlah Dievaluasi": 102,
+    "Jumlah Sampel Valid": 102,
+    "Berhasil": 6,
+    "Gagal": 96,
+    "Lebih Hitung": 30,
+    "Kurang Hitung": 66,
+    "Exact Match Rate (%)": 5.882352941176471,
+    "Tolerance ±1 (%)": 10.784313725490197,
+    "MAE": 6.235294117647059,
+    "RMSE": 7.240951080418898,
+    "MAPE (%)": 33.13031352892033,
+    "N MAE": 102,
+    "N RMSE": 102,
+    "N MAPE": 102,
+    "Diproses": 102,
+    "Gagal Diproses": 0,
+    "Ground Truth Valid": 102,
+    "Tanpa Ground Truth": 0,
+    "Deteksi Tepat / Seluruh Gambar (%)": 5.882352941176471
+  },
+  "thresholds": [
+    0.1,
+    0.2,
+    0.35
+  ]
+}

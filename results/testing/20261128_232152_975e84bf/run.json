@@ -1,0 +1,57 @@
+{
+  "training_run": "20261128_231808_3f7b8cac",
+  "kind": "research",
+  "configurations": {
+    "Without Canny & Morphological Edge Filtering": [
+      false,
+      {
+        "canny_low_factor": 0.66,
+        "canny_high_factor": 1.33,
+        "canny_low_floor": 20,
+        "canny_high_ceiling": 240,
+        "closing_kernel": 5,
+        "dilation_kernel": 3,
+        "erosion_kernel": 3,
+        "prominence_factor": 1.0,
+        "distance_factor": 0.65,
+        "continuity_offset": 0.0,
+        "dp_window": null,
+        "edge_weight": 0.35
+      }
+    ],
+    "Default Parameters": [
+      true,
+      {
+        "canny_low_factor": 0.66,
+        "canny_high_factor": 1.33,
+        "canny_low_floor": 20,
+        "canny_high_ceiling": 240,
+        "closing_kernel": 5,
+        "dilation_kernel": 3,
+        "erosion_kernel": 3,
+        "prominence_factor": 1.0,
+        "distance_factor": 0.65,
+        "continuity_offset": 0.0,
+        "dp_window": null,
+        "edge_weight": 0.35
+      }
+    ],
+    "Calibrated Parameters": [
+      true,
+      {
+        "canny_low_factor": 0.56,
+        "canny_high_factor": 1.18,
+        "canny_low_floor": 15,
+        "canny_high_ceiling": 225,
+        "closing_kernel": 5,
+        "dilation_kernel": 3,
+        "erosion_kernel": 3,
+        "prominence_factor": 1.25,
+        "distance_factor": 0.78,
+        "continuity_offset": 0.06,
+        "dp_window": 3,
+        "edge_weight": 0.55
+      }
+    ]
+  }
+}

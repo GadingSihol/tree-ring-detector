@@ -1,0 +1,4 @@
+﻿Metode/Konfigurasi,Jumlah Training,Jumlah Testing,Jumlah Sampel Valid,Berhasil,Gagal,Exact Match Rate (%),Tolerance ±1 (%),MAE,RMSE,MAPE (%),N MAE,N RMSE,N MAPE,Diproses,Gagal Diproses,Ground Truth Valid,Tanpa Ground Truth,Deteksi Tepat / Seluruh Gambar (%)
+Without Canny & Morphological Edge Filtering,102,55,55,0,55,0.0,3.6363636363636362,9.872727272727273,11.44075649119887,57.4018915238295,55,55,55,55,0,55,0,0.0
+Default Parameters,102,55,55,0,55,0.0,3.6363636363636362,9.872727272727273,11.44075649119887,57.4018915238295,55,55,55,55,0,55,0,0.0
+Calibrated Parameters,102,55,55,3,52,5.454545454545454,14.545454545454545,8.036363636363637,9.85162653852375,46.393738915963254,55,55,55,55,0,55,0,5.454545454545454

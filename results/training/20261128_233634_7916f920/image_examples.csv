@@ -1,0 +1,2 @@
+﻿No.,Nama File,Member,Ground Truth,Prediksi Sistem,Estimasi Usia,Absolute Error,Squared Error,Absolute Percentage Error (%),Status Exact Match,Status Tolerance ±1,Status Pemrosesan,Pith X,Pith Y,Waktu (s),Keterangan,Panel
+1,T0_B1_N27_A.png,dataset_asli_tree_rings/UruDendro4/images/T0_B1_N27_A.png,22,15,15,7,49,31.818181818181817,Gagal,Gagal,Diproses,355,378,1.541499400000248,,C:\S_3\Mechine_learning\Comvis\Tree_Rings\results\training\20261128_233634_7916f920\images\1\panels\001_T0_B1_N27_A.png

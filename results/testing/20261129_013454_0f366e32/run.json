@@ -1,0 +1,42 @@
+{
+  "training_run": "20261128_235759_2f47e5c6",
+  "kind": "ccl",
+  "configurations": {
+    "Calibrated Parameters": [
+      true,
+      {
+        "canny_low_factor": 0.56,
+        "canny_high_factor": 1.18,
+        "canny_low_floor": 15,
+        "canny_high_ceiling": 225,
+        "closing_kernel": 5,
+        "dilation_kernel": 3,
+        "erosion_kernel": 3,
+        "prominence_factor": 1.25,
+        "distance_factor": 0.78,
+        "continuity_offset": 0.06,
+        "dp_window": 3,
+        "edge_weight": 0.55
+      }
+    ],
+    "Calibrated + CCL": [
+      true,
+      {
+        "canny_low_factor": 0.56,
+        "canny_high_factor": 1.18,
+        "canny_low_floor": 15,
+        "canny_high_ceiling": 225,
+        "closing_kernel": 5,
+        "dilation_kernel": 3,
+        "erosion_kernel": 3,
+        "prominence_factor": 1.25,
+        "distance_factor": 0.78,
+        "continuity_offset": 0.06,
+        "dp_window": 3,
+        "edge_weight": 0.55,
+        "ccl_min_coverage": 0.2
+      }
+    ]
+  },
+  "ccl_calibration_run": "20261129_012919_5641c7b1"
+}
