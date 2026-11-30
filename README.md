@@ -18,11 +18,13 @@ Aplikasi berbasis **Streamlit** dan **Computer Vision** untuk mendeteksi serta m
 ---
 
 ## ✨ Fitur Utama
-- **Pra-Pemrosesan Kontras Tinggi:** Menggabungkan kanal pencahayaan **CIELAB ($L^*$)** dan **Blue Channel**, *Bilateral Filtering* (reduksi *noise* serat kayu tanpa memburamkan garis), *CLAHE*, serta *Unsharp Masking*.
-- **Segmentasi Otomatis:** Menggunakan deteksi warna HSV untuk foto berlatar studio putih dan AI (`rembg` dengan model ringan `u2netp`) untuk foto berlatar alam/kompleks.
-- **Lokalisasi Pusat (*Pith*) & Pelacakan 360°:** Menggunakan *Distance Transform*, gradien *Sobel*, *Polar Remap*, serta *Wrapped Dynamic Programming* dengan estimasi kepadatan cincin adaptif.
-- **Dua Mode Input:** Unggah gambar satuan/banyak sekaligus (`.JPG`, `.JPEG`, `.PNG`) atau jalankan pengujian massal menggunakan dataset berformat `.ZIP`.
-- **Ekspor Hasil:** Unduh gambar hasil deteksi (`.PNG`) dan tabel rekapitulasi hasil (`.CSV`).
+
+- **Informasi Dataset.** Validasi arsip ZIP lokal dan tampilkan ringkasan jumlah gambar serta anotasi.
+- **Deteksi Cincin dan Estimasi Usia.** Tingkatkan kontras dengan gabungan kanal L* CIELAB dan kanal biru, bilateral filtering, CLAHE, serta unsharp masking. Segmentasi penampang menggunakan HSV atau rembg jika tersedia. Pusat kayu (*pith*) dicari dengan distance transform dan gradien Sobel. Kontur cincin dilacak pada koordinat polar dengan dynamic programming dan dapat diperhalus dengan Canny serta filter morfologi.
+- **Training / Calibration.** Kalibrasi parameter deteksi pada citra asli UruDendro4 dengan anotasi valid, simpan parameter terbaik, dan unduh riwayat kalibrasi dalam CSV.
+- **Testing / Evaluation.** Uji dataset Google lokal atau unggah satu maupun beberapa gambar JPG, JPEG, PNG, atau arsip ZIP. Anotasi JSON pasangan bersifat opsional dan digunakan untuk membandingkan prediksi dengan jumlah cincin acuan. Pada dataset Google lokal, aplikasi membandingkan konfigurasi tanpa Canny dan filter morfologi, konfigurasi bawaan, serta konfigurasi terkalibrasi. Pengujian membutuhkan parameter kalibrasi tersimpan.
+- **Eksperimen CCL.** Kalibrasi ambang *Connected Component Labeling* menggunakan UruDendro4, lalu bandingkan deteksi dengan dan tanpa penyaringan CCL pada dataset Google.
+- **Visualisasi dan Ekspor.** Lihat perbandingan akurasi, tabel evaluasi, dan panel gambar hasil deteksi. Unduh ringkasan, detail, serta perbandingan metode dalam format CSV.
 
 ---
 
