@@ -12,6 +12,7 @@ __pycache__/
 # Backup files
 *.bak
 backup_before_*/
+backup_readme_*/
 
 # Matplotlib cache
 .matplotlib/

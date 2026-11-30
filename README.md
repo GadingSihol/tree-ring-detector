@@ -6,6 +6,17 @@ Aplikasi berbasis **Streamlit** dan **Computer Vision** untuk mendeteksi serta m
 
 ---
 
+## Anggota Kelompok
+
+| Nama | NIM |
+| --- | --- |
+| Sherly Tamara | 535250068 |
+| Josephine Asnat | 535250072 |
+| Calvin Emanuel Suhendra | 535250080 |
+| Gading Sihol Yobel Simanjuntak | 535250084 |
+
+---
+
 ## ✨ Fitur Utama
 - **Pra-Pemrosesan Kontras Tinggi:** Menggabungkan kanal pencahayaan **CIELAB ($L^*$)** dan **Blue Channel**, *Bilateral Filtering* (reduksi *noise* serat kayu tanpa memburamkan garis), *CLAHE*, serta *Unsharp Masking*.
 - **Segmentasi Otomatis:** Menggunakan deteksi warna HSV untuk foto berlatar studio putih dan AI (`rembg` dengan model ringan `u2netp`) untuk foto berlatar alam/kompleks.
@@ -30,15 +41,21 @@ Setelah mengunduh `Dataset_Tree Rings.zip` dari Google Drive, letakkan file ters
 ```text
 Tree_Rings/
 ├── .streamlit/
-│   └── config.toml                 # Konfigurasi tema gelap (Dark Mode) & batas upload 500 MB
+│   └── config.toml
+├── results/
 ├── Streamlit/
 │   └── dataset/
-│       └── Dataset_Tree Rings.zip  # Diunduh terpisah dari Google Drive (tidak ikut di-push ke Git)
-├── .gitignore                      # Pengecualian folder venv, cache, dan file .zip besar
-├── app.py                          # Kode utama aplikasi Streamlit & algoritma deteksi
-├── requirements.txt                # Daftar library Python yang dibutuhkan
-└── README.md                       # Dokumentasi dan panduan penggunaan
+│       └── dataset_tree_rings_fix.zip
+├── .gitignore
+├── README.md
+├── app.py
+├── detector.py
+├── requirements.txt
+├── research.py
+└── train.py
 ```
+
+Folder `Streamlit/dataset/` digunakan untuk menyimpan ZIP yang diunduh terpisah saat menjalankan aplikasi secara lokal.
 
 ---
 
