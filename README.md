@@ -42,44 +42,49 @@ Tree_Rings/
 
 ---
 
-## 💻 Cara Menjalankan di Perangkat Sendiri (Lokal)
+## Cara Menjalankan di Perangkat Sendiri (Lokal)
 
-### 1. Clone Repositori & Siapkan Dataset
-```bash
-git clone [https://github.com/GadingSihol/tree-ring-detector.git](https://github.com/GadingSihol/tree-ring-detector.git)
-cd tree-ring-detector
-```
-*(Opsional) Buat folder `Streamlit/dataset/` lalu masukkan file `Dataset_Tree Rings.zip` yang sudah diunduh dari tautan Google Drive di atas.*
+Buka folder proyek di VS Code, lalu buka terminal di folder yang berisi `app.py` dan `requirements.txt`. Gunakan Python 3.12. Dataset ZIP opsional jika Anda hanya ingin mencoba unggah gambar.
 
-### 2. Buat & Aktifkan Virtual Environment (`venv`)
-Disarankan menggunakan **Python 3.12** agar seluruh *library* berjalan optimal:
+### Windows PowerShell dengan virtual environment
 
-```bash
-# Buat virtual environment
-python -m venv venv
+Jika belum punya virtual environment, buat dengan perintah berikut.
 
-# Aktifkan di Windows (Command Prompt)
-venv\Scripts\activate
-
-# Aktifkan di Windows (PowerShell)
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-venv\Scripts\Activate.ps1
-
-# Aktifkan di macOS / Linux
-source venv/bin/activate
+```powershell
+py -3.12 -m venv venv
 ```
 
-### 3. Instal Dependensi
-```bash
-pip install -r requirements.txt
-```
-*(Catatan untuk pengguna Windows: Jika muncul error `DLL load failed while importing cv2` karena kebijakan keamanan Windows, jalankan `pip uninstall -y opencv-python` lalu `pip install opencv-python-headless`)*.
+Jika perintah `py` tidak tersedia, cek `python --version`. Jika menunjuk ke Python 3.12, gunakan `python -m venv venv`.
 
-### 4. Jalankan Aplikasi
-```bash
-streamlit run app.py
+Instal dependensi dan jalankan Streamlit melalui Python di dalam `venv`.
+
+```powershell
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
+.\venv\Scripts\python.exe -m streamlit run app.py
 ```
-Browser akan otomatis terbuka di alamat `http://localhost:8501`.
+
+Perintah ini bisa digunakan saat PowerShell memblokir skrip aktivasi `Activate.ps1` dan eksekusi `python.exe` di dalam `venv` diizinkan.
+
+### Windows dengan Python yang sudah terpasang
+
+Jika `venv\Scripts\python.exe` diblokir tetapi Python 3.12 yang terpasang di Windows diizinkan berjalan, gunakan interpreter tersebut. Dependensi diinstal untuk akun pengguna Anda dan dapat dipakai bersama proyek Python lain pada versi yang sama.
+
+```powershell
+py -3.12 -m pip install --user -r requirements.txt
+py -3.12 -m streamlit run app.py
+```
+
+Jika `py` tidak tersedia dan `python --version` menunjukkan Python 3.12, gunakan `python` sebagai pengganti `py -3.12` pada kedua perintah. Jika Python yang terpasang juga diblokir oleh kebijakan perangkat, gunakan demo online di bagian berikut atau minta bantuan administrator perangkat.
+
+### macOS atau Linux
+
+```bash
+python3.12 -m venv venv
+./venv/bin/python -m pip install -r requirements.txt
+./venv/bin/python -m streamlit run app.py
+```
+
+Buka **Local URL** yang ditampilkan di terminal, biasanya `http://localhost:8501`. Tekan `Ctrl+C` di terminal untuk menghentikan aplikasi.
 
 ---
 
